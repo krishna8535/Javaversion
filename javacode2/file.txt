@@ -1,0 +1,11 @@
+public class MethodsExample {
+    // Method to add two numbers
+    public static int addNumbers(int a, int b) {
+        return a + b;
+    }
+
+    public static void main(String[] args) {
+        int sum = addNumbers(10, 5); // Calling the addNumbers method
+        System.out.println("Sum: " + sum);
+    }
+}
